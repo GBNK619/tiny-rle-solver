@@ -5,3 +5,5 @@ One whole-text regex: `/^.*\n|([A-Z])\1*/g`. Without the `m` flag, `^` anchors o
 Size choices: a single `f=require('fs')` binding beats destructuring three renamed imports; `readFileSync(...)+''` beats the `'utf8'` argument; the output name is `n.slice(0,-2)+'out'` since the input name always ends in `.in`.
 
 Directories come from `MAKEFUN_INPUT_DIR`/`MAKEFUN_OUTPUT_DIR` env vars (how the harness passes them), destructured with `/input` and `/output` defaults so a bare run still works; destructuring-with-defaults is shorter than `||` fallbacks and the repeated `MAKEFUN_` prefix compresses well.
+
+Validation: grade-local 100/100 (3/3 examples), compressed size 850.210 bytes.
